@@ -1,0 +1,56 @@
+<section id="services">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="section-heading">{% if page.url contains '/it/' %}Servizi{% else %}Services{% endif %}</h2>
+                    <h3 class="section-subheading text-muted">
+                        {% if page.url contains '/it/' %}Eccellenza artigianale al servizio del taglio.{% else %}Craftsmanship excellence at your service.{% endif %}
+                    </h3>
+                </div>
+            </div>
+            <div class="row text-center">
+                <div class="col-md-4">
+                    <span class="fa-stack fa-4x">
+                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
+                        <i class="fa fa-cogs fa-stack-1x fa-inverse"></i>
+                    </span>
+                    <h4 class="service-heading">{% if page.url contains '/it/' %}Coltelli su Misura{% else %}Custom Knives{% endif %}</h4>
+                    <p class="text-muted">
+                        {% if page.url contains '/it/' %}
+                        Progettazione e realizzazione di lame uniche, personalizzate in base alle esigenze del cliente e ai materiali scelti.
+                        {% else %}
+                        Design and creation of unique blades, customized according to customer needs and chosen materials.
+                        {% endif %}
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <span class="fa-stack fa-4x">
+                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
+                        <i class="fa fa-fire fa-stack-1x fa-inverse"></i>
+                    </span>
+                    <h4 class="service-heading">{% if page.url contains '/it/' %}Forgiatura a Mano{% else %}Hand Forging{% endif %}</h4>
+                    <p class="text-muted">
+                        {% if page.url contains '/it/' %}
+                        Lavorazione tradizionale dell'acciaio con forgiatura a caldo e trattamenti termici specifici per ogni tipo di lama.
+                        {% else %}
+                        Traditional steel processing with hot forging and specific heat treatments for each type of blade.
+                        {% endif %}
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <span class="fa-stack fa-4x">
+                        <i class="fa fa-circle fa-stack-2x text-primary"></i>
+                        <i class="fa fa-tint fa-stack-1x fa-inverse"></i>
+                    </span>
+                    <h4 class="service-heading">{% if page.url contains '/it/' %}Restauro e Affilatura{% else %}Restoration & Sharpening{% endif %}</h4>
+                    <p class="text-muted">
+                        {% if page.url contains '/it/' %}
+                        Servizio professionale di riaffilatura e restauro conservativo di vecchi coltelli per riportarli al loro antico splendore.
+                        {% else %}
+                        Professional resharpening service and conservative restoration of old knives to bring them back to their former glory.
+                        {% endif %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>

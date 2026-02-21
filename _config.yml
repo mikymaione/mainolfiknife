@@ -1,0 +1,41 @@
+# Site settings
+url: "https://www.mainolfiknife.com"
+title: "Mainolfi Knife"
+email: "info@mainolfiknife.com"
+description: "High-quality handcrafted cutlery. Custom handmade knives, blending tradition, technique, and Italian design."
+
+# Language settings
+languages: ["en", "it"]
+
+# Team names
+people:
+  - name: "Riccardo Mainolfi"
+    pic: 1
+    position: "Master Blade Smith"
+    social:
+      - title: facebook
+        url: https://www.facebook.com/mainolfiknife/
+      - title: instagram
+        url: https://www.instagram.com/mainolfiknife/
+
+# Social networks
+social:
+  - title: facebook
+    url: https://www.facebook.com/mainolfiknife/
+  - title: instagram
+    url: https://www.instagram.com/mainolfiknife/
+
+# Address
+address:
+  - line: "Mainolfi Knife"
+  - line: "Italy"
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+# Multilingual Collections
+collections:
+  posts_it:
+    output: true
+    permalink: /it/:year/:month/:day/:title/

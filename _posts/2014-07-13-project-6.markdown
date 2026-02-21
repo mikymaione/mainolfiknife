@@ -1,0 +1,14 @@
+---
+title: Round Icons Knife
+subtitle: Custom Series
+layout: default
+modal-id: 6
+date: 2014-07-15
+img: roundicons.png
+thumbnail: roundicons-thumbnail.png
+alt: custom knife image
+project-date: April 2024
+client: Private Collector
+category: Fixed Blade
+description: Detailed description of the knife in English. Mention steel type, handle material, and craftsmanship.
+---

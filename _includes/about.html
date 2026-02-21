@@ -1,0 +1,83 @@
+<section id="about">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center">
+                <h2 class="section-heading">{% if page.url contains '/it/' %}La Storia{% else %}About{% endif %}</h2>
+                <h3 class="section-subheading text-muted">
+                    {% if page.url contains '/it/' %}Dalla passione per il ferro alla lama finita.{% else %}From passion for steel to the finished blade.{% endif %}
+                </h3>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="timeline">
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="{{ site.baseurl }}/img/about/1.jpg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>{% if page.url contains '/it/' %}Le Origini{% else %}The Origins{% endif %}</h4>
+                                <h4 class="subheading">{% if page.url contains '/it/' %}La scintilla della creazione{% else %}The spark of creation{% endif %}</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">
+                                    {% if page.url contains '/it/' %}
+                                    Tutto è iniziato con il fascino per il metallo e la tradizione fabbrile italiana.
+                                    {% else %}
+                                    It all started with a fascination for metal and Italian blacksmithing tradition.
+                                    {% endif %}
+                                </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="{{ site.baseurl }}/img/about/2.jpg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>{% if page.url contains '/it/' %}Tecnica e Studio{% else %}Technique and Study{% endif %}</h4>
+                                <h4 class="subheading">{% if page.url contains '/it/' %}L'evoluzione della lama{% else %}Blade evolution{% endif %}</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">
+                                    {% if page.url contains '/it/' %}
+                                    Anni di studio sui trattamenti termici e sui materiali per garantire prestazioni eccellenti.
+                                    {% else %}
+                                    Years of study on heat treatments and materials to ensure excellent performance.
+                                    {% endif %}
+                                </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="timeline-image">
+                            <img class="img-circle img-responsive" src="{{ site.baseurl }}/img/about/3.jpg" alt="">
+                        </div>
+                        <div class="timeline-panel">
+                            <div class="timeline-heading">
+                                <h4>Mainolfi Knife</h4>
+                                <h4 class="subheading">{% if page.url contains '/it/' %}L'artigianato oggi{% else %}Craftsmanship today{% endif %}</h4>
+                            </div>
+                            <div class="timeline-body">
+                                <p class="text-muted">
+                                    {% if page.url contains '/it/' %}
+                                    Ogni coltello è un pezzo unico, forgiato con dedizione nel nostro laboratorio.
+                                    {% else %}
+                                    Each knife is a unique piece, forged with dedication in our laboratory.
+                                    {% endif %}
+                                </p>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="timeline-inverted">
+                        <div class="timeline-image">
+                            <h4>{% if page.url contains '/it/' %}Fai parte<br>della nostra<br>storia!{% else %}Be Part<br>Of Our<br>Story!{% endif %}</h4>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>

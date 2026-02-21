@@ -1,0 +1,57 @@
+<nav class="navbar navbar-default navbar-fixed-top">
+        <div class="container">
+            <div class="navbar-header page-scroll">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand page-scroll" href="#page-top">{{site.title}}</a>
+            </div>
+
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="hidden">
+                        <a href="#page-top"></a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#services">{% if page.url contains '/it/' %}Servizi{% else %}Services{% endif %}</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#about">{% if page.url contains '/it/' %}Chi Sono{% else %}About{% endif %}</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#team">Team</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#contact">{% if page.url contains '/it/' %}Contatti{% else %}Contact{% endif %}</a>
+                    </li>
+                    <li class="language-selector">
+                        <a href="{{ site.url }}/" style="display:inline; padding-right:5px; {% unless page.url contains '/it/' %}font-weight:bold; color:#fed136;{% endunless %}">EN</a>
+                        <span style="color:white">|</span>
+                        <a href="{{ site.url }}/it/" style="display:inline; padding-left:5px; {% if page.url contains '/it/' %}font-weight:bold; color:#fed136;{% endif %}">IT</a>
+                    </li>
+                </ul>
+            </div>
+            </div>
+    </nav>
+
+    <header>
+        <div class="container">
+            <div class="intro-text">
+                <div class="intro-lead-in">
+                    {% if page.url contains '/it/' %}Benvenuti nel Laboratorio!{% else %}Welcome To Our Studio!{% endif %}
+                </div>
+                <div class="intro-heading">
+                    {% if page.url contains '/it/' %}L'arte della lama{% else %}The art of the blade{% endif %}
+                </div>
+                <a href="#services" class="page-scroll btn btn-xl">
+                    {% if page.url contains '/it/' %}Scopri di più{% else %}Tell Me More{% endif %}
+                </a>
+            </div>
+        </div>
+    </header>

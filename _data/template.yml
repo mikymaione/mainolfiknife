@@ -1,0 +1,13 @@
+# Color settings (hex-codes without the leading hash-tag)
+# Palette: Acciaio Scuro, Grigio Fumo e Arancio Brunito (richiamo al fuoco della forgia)
+color:
+  primary: d4af37        # Oro antico/Ottone (ottimo per i dettagli dei coltelli)
+  secondary: 222222      # Nero antracite per i contrasti
+  secondary-dark: 1a1a1a # Quasi nero per i testi forti
+  muted: 888888          # Grigio metallo per i testi secondari
+
+# Font Families
+# Font puliti ma con carattere: Montserrat per i titoli, Roboto o Serif per i testi
+font:
+  primary: 'Montserrat, "Helvetica Neue", Helvetica, Arial, sans-serif'
+  secondary: '"Playfair Display", "Droid Serif", "Helvetica Neue", Helvetica, Arial, sans-serif'

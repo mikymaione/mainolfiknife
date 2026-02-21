@@ -1,0 +1,14 @@
+---
+title: Round Icons - Versione IT
+subtitle: Serie Custom
+layout: default
+modal-id: 6
+date: 2014-07-15
+img: roundicons.png
+thumbnail: roundicons-thumbnail.png
+alt: immagine coltello custom
+project-date: Aprile 2024
+client: Collezionista Privato
+category: Lama Fissa
+description: Descrizione dettagliata del coltello in Italiano. Specifica il tipo di acciaio, il materiale del manico e le lavorazioni effettuate.
+---
